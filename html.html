@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HTML is the standard language used to describe the structure and content of every web page.">
+<title>HTML (HyperText Markup Language) | Developer ePortfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b5bd6'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white'%3E%7B%7D%3C/text%3E%3C/svg%3E">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<div id="nav"></div>
+<header class="page-head"><div class="container"><div class="d-flex align-items-center gap-3 mb-3"><div class="icon-box"><i class="bi bi-filetype-html"></i></div><h1 class="mb-0">HTML (HyperText Markup Language)</h1></div><p class="lead mb-0" style="max-width:760px">HTML is the standard language used to describe the structure and content of every web page.</p></div></header>
+<main class="container py-5"><div class="row g-4">
+<aside class="col-lg-3 d-none d-lg-block"><div class="toc"><h6 class="mb-2">On this page</h6><a href="#t0">Introduction to HTML</a><a href="#t1">History and purpose</a><a href="#t2">Document structure</a><a href="#t3">Common tags: headings, paragraphs, links, images, lists</a><a href="#t4">Tables</a><a href="#t5">Forms</a><a href="#t6">Semantic elements</a><a href="#t7">Why semantic HTML matters</a><a href="#demo">Live demonstration</a></div></aside>
+<div class="col-lg-9">
+<h2 class="section-title">Key topics explained</h2><div class="title-bar"></div>
+<p class="muted">Each topic starts with a short definition and is followed by an example.</p>
+<article class="topic reveal" id="t0"><h3>Introduction to HTML</h3>
+<p class="def mb-2"><b>Definition:</b> The markup language that tells the browser what each part of a page is, such as a heading, paragraph or image.</p><p class="ex mb-0"><b>Example:</b> A page about me uses a heading for my name, a paragraph for my story and a list for my hobbies.</p></article><article class="topic reveal" id="t1"><h3>History and purpose</h3>
+<p class="def mb-2"><b>Definition:</b> HTML was created by Tim Berners-Lee in 1991 to share documents on the web. The current version, HTML5, adds audio, video, forms and semantic elements.</p><p class="ex mb-0"><b>Example:</b> Before HTML5, playing video needed extra plug-ins. Now the browser plays it directly.</p></article><article class="topic reveal" id="t2"><h3>Document structure</h3>
+<p class="def mb-2"><b>Definition:</b> Every page has a doctype line, an html element, a head for information about the page and a body for visible content.</p><p class="ex mb-0"><b>Example:</b> The title in the head appears on the browser tab, while the text in the body appears on the screen.</p></article><article class="topic reveal" id="t3"><h3>Common tags: headings, paragraphs, links, images, lists</h3>
+<p class="def mb-2"><b>Definition:</b> Basic elements for content. Headings run from h1 to h6, paragraphs use p, links use a, images use img, and lists use ul, ol and li.</p><p class="ex mb-0"><b>Example:</b> A recipe page has an h1 for the dish name, a p for the description, an img for the photo and an ol for the steps.</p></article><article class="topic reveal" id="t4"><h3>Tables</h3>
+<p class="def mb-2"><b>Definition:</b> Elements that show data in rows and columns using table, tr, th and td.</p><p class="ex mb-0"><b>Example:</b> A timetable with days as column headings and subjects in each cell.</p></article><article class="topic reveal" id="t5"><h3>Forms</h3>
+<p class="def mb-2"><b>Definition:</b> Elements that collect information from users, such as input, select, textarea and button.</p><p class="ex mb-0"><b>Example:</b> A registration form asks for name, email and course and sends them with a submit button.</p></article><article class="topic reveal" id="t6"><h3>Semantic elements</h3>
+<p class="def mb-2"><b>Definition:</b> Tags whose names describe their meaning: header, nav, main, section, article and footer.</p><p class="ex mb-0"><b>Example:</b> A blog uses header for the logo, nav for the menu, article for each post and footer for contact details.</p></article><article class="topic reveal" id="t7"><h3>Why semantic HTML matters</h3>
+<p class="def mb-2"><b>Definition:</b> It makes pages easier to read, improves accessibility for screen readers and helps search engines understand the content.</p><p class="ex mb-0"><b>Example:</b> A screen reader user can jump straight to the main content because it is marked as main.</p></article>
+<section id="demo" class="mt-5"><h2 class="section-title">Live demonstration</h2><div class="title-bar"></div>
+<div class="demo mb-4"><h5 class="mb-3">Student registration form</h5>
+<form id="regForm" class="row g-3" novalidate>
+<div class="col-md-6"><label class="form-label" for="rn">Full name</label><input id="rn" name="name" class="form-control" required minlength="3"><div class="invalid-feedback">Enter at least 3 characters.</div></div>
+<div class="col-md-6"><label class="form-label" for="re">Email</label><input id="re" name="email" type="email" class="form-control" required><div class="invalid-feedback">Enter a valid email.</div></div>
+<div class="col-md-6"><label class="form-label" for="rd">Date of birth</label><input id="rd" type="date" class="form-control" required><div class="invalid-feedback">Choose a date.</div></div>
+<div class="col-md-6"><label class="form-label" for="rc">Course</label><select id="rc" name="course" class="form-select" required><option value="">Choose...</option><option>Web Development</option><option>Computer Science</option><option>Data Science</option></select><div class="invalid-feedback">Select a course.</div></div>
+<div class="col-12"><span class="form-label d-block">Study mode</span><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="mode" id="m1" checked><label class="form-check-label" for="m1">Full time</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="mode" id="m2"><label class="form-check-label" for="m2">Part time</label></div></div>
+<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rt" required><label class="form-check-label" for="rt">I agree to the terms</label><div class="invalid-feedback">You must agree to continue.</div></div></div>
+<div class="col-12"><button class="btn btn-brand">Register</button></div></form><div id="regOut"></div></div>
+<div class="row g-3"><div class="col-md-6"><div class="explain"><h5><i class="bi bi-gear me-2 text-primary"></i>How it works</h5><p>The form uses HTML form elements: text and email inputs, a date picker, a drop-down list, radio buttons and a checkbox. Each input has a label linked to it, which helps accessibility. The required and minlength attributes make the browser check the data. When valid, a short script shows a confirmation message instead of reloading the page.</p></div></div>
+<div class="col-md-6"><div class="explain"><h5><i class="bi bi-patch-check me-2 text-success"></i>What it shows</h5><p>It shows that I can build a complete, accessible form with different input types and built-in validation, and that I understand why labels and correct structure matter.</p></div></div></div></section>
+<div class="d-flex justify-content-between mt-5"><a class="btn btn-outline-secondary rounded-pill" href="full-stack.html"><i class="bi bi-arrow-left"></i> Full Stack Development</a><a class="btn btn-brand" href="css.html">CSS <i class="bi bi-arrow-right"></i></a></div>
+</div></div></main>
+<div id="foot"></div>
+<button id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

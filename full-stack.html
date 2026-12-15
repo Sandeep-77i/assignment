@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Full stack development means building both the part of a website that people see and the part that works behind the scenes.">
+<title>What is Full Stack Development? | Developer ePortfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b5bd6'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white'%3E%7B%7D%3C/text%3E%3C/svg%3E">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<div id="nav"></div>
+<header class="page-head"><div class="container"><div class="d-flex align-items-center gap-3 mb-3"><div class="icon-box"><i class="bi bi-layers"></i></div><h1 class="mb-0">What is Full Stack Development?</h1></div><p class="lead mb-0" style="max-width:760px">Full stack development means building both the part of a website that people see and the part that works behind the scenes.</p></div></header>
+<main class="container py-5"><div class="row g-4">
+<aside class="col-lg-3 d-none d-lg-block"><div class="toc"><h6 class="mb-2">On this page</h6><a href="#t0">Full Stack Development</a><a href="#t1">Frontend vs Backend</a><a href="#t2">Frontend technologies</a><a href="#t3">Backend technologies</a><a href="#t4">Databases</a><a href="#t5">APIs</a><a href="#t6">Responsibilities of a Full Stack Developer</a><a href="#t7">Real-world examples</a><a href="#t8">How the layers work together</a><a href="#demo">Live demonstration</a></div></aside>
+<div class="col-lg-9">
+<h2 class="section-title">Key topics explained</h2><div class="title-bar"></div>
+<p class="muted">Each topic starts with a short definition and is followed by an example.</p>
+<article class="topic reveal" id="t0"><h3>Full Stack Development</h3>
+<p class="def mb-2"><b>Definition:</b> Building every layer of a web application: the user interface, the server logic and the database.</p><p class="ex mb-0"><b>Example:</b> An online shop where one developer designs the product page, writes the code that processes the order and stores the order in a database.</p></article><article class="topic reveal" id="t1"><h3>Frontend vs Backend</h3>
+<p class="def mb-2"><b>Definition:</b> Frontend is the part that runs in the user's browser. Backend is the part that runs on a server and the user cannot see.</p><p class="ex mb-0"><b>Example:</b> On a login page, the form and buttons are frontend. Checking the password against saved data is backend.</p></article><article class="topic reveal" id="t2"><h3>Frontend technologies</h3>
+<p class="def mb-2"><b>Definition:</b> Tools used to create what the user sees and clicks: HTML for structure, CSS for style and JavaScript for behaviour.</p><p class="ex mb-0"><b>Example:</b> A menu that opens when a button is clicked uses HTML for the menu, CSS for its colours and JavaScript for the click.</p></article><article class="topic reveal" id="t3"><h3>Backend technologies</h3>
+<p class="def mb-2"><b>Definition:</b> Languages and tools that run on a server to handle logic, security and data, such as Node.js, Python, PHP and Java.</p><p class="ex mb-0"><b>Example:</b> When a user submits a booking, a Python or Node.js program checks that the date is free and confirms the booking.</p></article><article class="topic reveal" id="t4"><h3>Databases</h3>
+<p class="def mb-2"><b>Definition:</b> Organised storage where an application keeps its information, for example MySQL, PostgreSQL or MongoDB.</p><p class="ex mb-0"><b>Example:</b> A student system saves names, courses and grades in tables and finds them again when asked.</p></article><article class="topic reveal" id="t5"><h3>APIs</h3>
+<p class="def mb-2"><b>Definition:</b> An API is a set of rules that lets the frontend and backend send requests and responses to each other, usually as JSON.</p><p class="ex mb-0"><b>Example:</b> A weather app asks an API for the weather in a city and the server answers with the temperature and conditions.</p></article><article class="topic reveal" id="t6"><h3>Responsibilities of a Full Stack Developer</h3>
+<p class="def mb-2"><b>Definition:</b> The tasks a developer carries out across the whole project, from design to deployment.</p><p class="ex mb-0"><b>Example:</b> Designing responsive pages, writing server code, creating databases, testing, fixing bugs, securing data and publishing the site.</p></article><article class="topic reveal" id="t7"><h3>Real-world examples</h3>
+<p class="def mb-2"><b>Definition:</b> Everyday applications that use frontend, backend and database together.</p><p class="ex mb-0"><b>Example:</b> Online banking, Facebook, Amazon, Netflix and food delivery apps all show pages, process requests and store user data.</p></article><article class="topic reveal" id="t8"><h3>How the layers work together</h3>
+<p class="def mb-2"><b>Definition:</b> A request moves from the browser to the server, then to the database, and the answer returns the same way.</p><p class="ex mb-0"><b>Example:</b> The user searches for a student, the server asks the database, and the result appears on the page. Try it in the demonstration below.</p></article>
+<section id="demo" class="mt-5"><h2 class="section-title">Live demonstration</h2><div class="title-bar"></div>
+<div class="demo mb-4"><div class="flow"><div class="node" id="n-front"><i class="bi bi-laptop"></i>Frontend</div><i class="bi bi-arrow-left-right fs-3"></i><div class="node" id="n-api"><i class="bi bi-hdd-network"></i>Backend / API</div><i class="bi bi-arrow-left-right fs-3"></i><div class="node" id="n-db"><i class="bi bi-database"></i>Database</div></div>
+<div class="input-group mb-3"><input id="fsName" class="form-control" placeholder="Search a student: Asha, Ravi or Mina"><button id="fsGo" class="btn btn-brand">Send request</button></div><div class="log" id="fsLog">Press "Send request" to watch the data travel.</div></div>
+<div class="row g-3"><div class="col-md-6"><div class="explain"><h5><i class="bi bi-gear me-2 text-primary"></i>How it works</h5><p>When you press the button, JavaScript reads the name you typed. It then runs five timed steps. Each step highlights one layer and writes what that layer is doing. A small list of students acts as the database. The result is shown back on the page, just like a real application.</p></div></div>
+<div class="col-md-6"><div class="explain"><h5><i class="bi bi-patch-check me-2 text-success"></i>What it shows</h5><p>It shows that I understand the full journey of a request: the frontend collects input, the backend processes it through an API, and the database supplies the data. I can also explain that each layer has a separate job.</p></div></div></div></section>
+<div class="d-flex justify-content-between mt-5"><a class="btn btn-outline-secondary rounded-pill" href="index.html"><i class="bi bi-arrow-left"></i> Home</a><a class="btn btn-brand" href="html.html">HTML <i class="bi bi-arrow-right"></i></a></div>
+</div></div></main>
+<div id="foot"></div>
+<button id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

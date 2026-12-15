@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CSS controls how HTML looks: colours, fonts, spacing and layout on every screen size.">
+<title>CSS (Cascading Style Sheets) | Developer ePortfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b5bd6'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white'%3E%7B%7D%3C/text%3E%3C/svg%3E">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<div id="nav"></div>
+<header class="page-head"><div class="container"><div class="d-flex align-items-center gap-3 mb-3"><div class="icon-box"><i class="bi bi-filetype-css"></i></div><h1 class="mb-0">CSS (Cascading Style Sheets)</h1></div><p class="lead mb-0" style="max-width:760px">CSS controls how HTML looks: colours, fonts, spacing and layout on every screen size.</p></div></header>
+<main class="container py-5"><div class="row g-4">
+<aside class="col-lg-3 d-none d-lg-block"><div class="toc"><h6 class="mb-2">On this page</h6><a href="#t0">Introduction to CSS</a><a href="#t1">Importance of CSS</a><a href="#t2">Inline, internal and external CSS</a><a href="#t3">Selectors and properties</a><a href="#t4">Colours, backgrounds, fonts and borders</a><a href="#t5">Margin, padding and the box model</a><a href="#t6">Flexbox</a><a href="#t7">CSS Grid</a><a href="#t8">Responsive design and media queries</a><a href="#demo">Live demonstration</a></div></aside>
+<div class="col-lg-9">
+<h2 class="section-title">Key topics explained</h2><div class="title-bar"></div>
+<p class="muted">Each topic starts with a short definition and is followed by an example.</p>
+<article class="topic reveal" id="t0"><h3>Introduction to CSS</h3>
+<p class="def mb-2"><b>Definition:</b> A style language that tells the browser how to display HTML elements.</p><p class="ex mb-0"><b>Example:</b> Making all headings dark blue and all buttons rounded with one rule.</p></article><article class="topic reveal" id="t1"><h3>Importance of CSS</h3>
+<p class="def mb-2"><b>Definition:</b> It separates design from content, keeps many pages consistent and makes a site attractive and easy to use.</p><p class="ex mb-0"><b>Example:</b> Changing one colour in a single file updates the look of the whole website.</p></article><article class="topic reveal" id="t2"><h3>Inline, internal and external CSS</h3>
+<p class="def mb-2"><b>Definition:</b> Inline CSS is written inside one tag. Internal CSS sits in a style element in the head. External CSS is a separate .css file linked to the page.</p><p class="ex mb-0"><b>Example:</b> A large website uses one external file so that every page shares the same design.</p></article><article class="topic reveal" id="t3"><h3>Selectors and properties</h3>
+<p class="def mb-2"><b>Definition:</b> A selector chooses which elements to style and a property says what to change, such as color or font-size.</p><p class="ex mb-0"><b>Example:</b> Selecting every paragraph and changing its text colour to grey, or selecting one class for a special button.</p></article><article class="topic reveal" id="t4"><h3>Colours, backgrounds, fonts and borders</h3>
+<p class="def mb-2"><b>Definition:</b> Properties that control the visual style: text colour, background colour or image, typeface and size, and outlines.</p><p class="ex mb-0"><b>Example:</b> A card with a white background, a thin grey border with rounded corners and a clean sans-serif font.</p></article><article class="topic reveal" id="t5"><h3>Margin, padding and the box model</h3>
+<p class="def mb-2"><b>Definition:</b> Every element is a box made of content, padding, border and margin. Padding is space inside the border and margin is space outside it.</p><p class="ex mb-0"><b>Example:</b> Padding stops text touching the edge of a button, while margin keeps two buttons apart.</p></article><article class="topic reveal" id="t6"><h3>Flexbox</h3>
+<p class="def mb-2"><b>Definition:</b> A layout method for arranging items in a row or column and aligning them easily.</p><p class="ex mb-0"><b>Example:</b> A navigation menu with links spaced evenly in a row.</p></article><article class="topic reveal" id="t7"><h3>CSS Grid</h3>
+<p class="def mb-2"><b>Definition:</b> A layout method for arranging items in rows and columns at the same time.</p><p class="ex mb-0"><b>Example:</b> A photo gallery with three equal columns.</p></article><article class="topic reveal" id="t8"><h3>Responsive design and media queries</h3>
+<p class="def mb-2"><b>Definition:</b> Responsive design makes a page fit every screen. Media queries apply different styles at certain screen widths.</p><p class="ex mb-0"><b>Example:</b> On a phone the three columns become one column, and on a desktop they show side by side.</p></article>
+<section id="demo" class="mt-5"><h2 class="section-title">Live demonstration</h2><div class="title-bar"></div>
+<div class="demo mb-4"><div class="row g-4 align-items-center"><div class="col-md-5"><div class="pcard"><div class="av"><i class="bi bi-person"></i></div><h5>Sam Carter</h5><p class="muted mb-2">Junior Web Developer</p><span class="badge text-bg-warning">Hover over me</span></div></div>
+<div class="col-md-7"><h5>Layout switcher</h5><p class="muted">Current layout: <b id="modeName">Row</b></p><div class="btn-group mb-2"><button class="btn btn-outline-primary" data-mode="">Row</button><button class="btn btn-outline-primary" data-mode="mode-col">Column</button><button class="btn btn-outline-primary" data-mode="mode-grid">Grid</button></div>
+<div id="layoutBox"><div class="lb">Box 1</div><div class="lb">Box 2</div><div class="lb">Box 3</div></div></div></div></div>
+<div class="row g-3"><div class="col-md-6"><div class="explain"><h5><i class="bi bi-gear me-2 text-primary"></i>How it works</h5><p>The profile card uses CSS transitions. On hover, the card lifts up with a shadow, and the avatar spins and grows. The layout switcher changes one class on the container. With that class the same three boxes become a row (Flexbox), a column (Flexbox with a different direction) or three equal columns (Grid).</p></div></div>
+<div class="col-md-6"><div class="explain"><h5><i class="bi bi-patch-check me-2 text-success"></i>What it shows</h5><p>It shows that I understand the box model, hover effects, transitions, Flexbox and Grid, and that one small CSS change can rearrange a whole layout.</p></div></div></div></section>
+<div class="d-flex justify-content-between mt-5"><a class="btn btn-outline-secondary rounded-pill" href="html.html"><i class="bi bi-arrow-left"></i> HTML</a><a class="btn btn-brand" href="bootstrap.html">Bootstrap <i class="bi bi-arrow-right"></i></a></div>
+</div></div></main>
+<div id="foot"></div>
+<button id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
